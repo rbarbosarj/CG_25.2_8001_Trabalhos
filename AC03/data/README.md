@@ -1,0 +1,1 @@
+Place your multiband GeoTIFF files here (one scene per folder). Do not commit large datasets to the repo.

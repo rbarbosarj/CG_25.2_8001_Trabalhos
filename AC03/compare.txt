@@ -1,0 +1,5 @@
+Resumo das melhorias aplicadas ao AC03:
+- Respostas teóricas no formato 1-4 integradas no código (docstring).
+- Script gera três cenas simuladas (Amazônia 2022/2024 e Saara 2024) com True Color, False Color e NDVI.
+- Implementada normalização robusta, máscara de nuvem simples, relatório NDVI (JSON).
+- Estrutura pronta para upload (README, requirements, notebook placeholder, figuras).
